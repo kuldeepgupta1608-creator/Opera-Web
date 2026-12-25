@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">MiniBrowser</string>
+    <string name="address_bar_hint">Search or enter website</string>
+    <string name="action_back">Back</string>
+    <string name="action_forward">Forward</string>
+    <string name="action_home">Home</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_stop">Stop loading</string>
+    <string name="action_go">Go</string>
+    <string name="action_clear_url">Clear address</string>
+    <string name="action_share">Share page</string>
+    <string name="action_more_options">More options</string>
+    <string name="menu_desktop_site">Desktop site</string>
+    <string name="menu_open_external">Open in browser</string>
+    <string name="menu_clear_data">Clear browsing data</string>
+    <string name="menu_copy_link">Copy link</string>
+    <string name="cd_secure_connection">Secure HTTPS connection</string>
+    <string name="cd_insecure_connection">Unsecured connection</string>
+    <string name="cd_search_icon">Search web</string>
+    <string name="error_title">Page couldn\'t load</string>
+    <string name="error_subtitle_offline">Check your connection and try again.</string>
+    <string name="error_ssl_title">Connection isn\'t secure</string>
+    <string name="error_ssl_subtitle">The security certificate for this site couldn\'t be verified.</string>
+    <string name="error_retry">Try again</string>
+    <string name="msg_data_cleared">Cache and cookies cleared</string>
+    <string name="msg_link_copied">Link copied to clipboard</string>
+    <string name="msg_no_app_for_link">No app found to open this link</string>
+    <string name="msg_desktop_on">Switched to desktop site</string>
+    <string name="msg_desktop_off">Switched to mobile site</string>
+</resources>

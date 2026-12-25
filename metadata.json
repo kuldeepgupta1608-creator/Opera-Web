@@ -1,0 +1,6 @@
+{
+  "name": "MiniBrowser",
+  "description": "Fast, clean, lightweight web browser with smart search and navigation controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
